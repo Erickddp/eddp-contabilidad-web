@@ -95,7 +95,6 @@ export const historial: Historico[] = [
         title: 'CFDI SQL LAB',
         subtitle: 'Laboratorio para aprender SQL con facturas ficticias',
         period: 'Febrero 2026',
-        demo: 'https://sql.erickddp.com',
         summary:
             'App web para practicar SQL con conceptos reales de CFDI 4.0 y datos cien por ciento ficticios: consultas, métricas y navegación por tablas.',
         successor: { title: 'Timbra', url: 'https://factura.erickddp.com' },
@@ -119,7 +118,6 @@ export const historial: Historico[] = [
         title: 'Analizador CFDI',
         subtitle: 'Análisis masivo de XML en el escritorio',
         period: 'Enero 2026',
-        demo: 'https://axml.erickddp.com',
         summary:
             'Aplicación de Windows que cargaba, clasificaba y analizaba CFDI 3.3 y 4.0 de forma masiva, sin conexión a internet.',
         successor: { title: 'Timbra', url: 'https://factura.erickddp.com' },
