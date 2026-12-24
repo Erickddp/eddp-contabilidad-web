@@ -47,8 +47,8 @@
 - **Herramientas propias** (sección "Tecnología propia"):
   - **Analizador CFDI**: análisis fiscal masivo de XML. https://axml.erickddp.com · repo `Erickddp/analizador-cfdi-python`
   - **CFDI SQL Lab**: consultas tipo SQL y dashboards sobre CFDI. https://sql.erickddp.com · repo `Erickddp/cfdi-sql-lab`
-  - **EVOAPP**: herramientas contables en un flujo guiado. https://app.evorix.com.mx
-  - **myfiscal**: https://myfiscal.erickddp.com
+  - **Timbra**: facturación CFDI 4.0 y cierre del mes. https://factura.erickddp.com
+  - **Inteligencia MX**: https://erickddp.github.io/inteligencia-mx/
   - **ContHabil** (próximamente): contabilidad RESICO automatizada.
   - **Nómina EDDP** (en desarrollo): motor de nómina propio.
   - **Descarga masiva de XML del SAT** (en desarrollo).
@@ -860,12 +860,11 @@ export const site = {
   tools: [
     { name: "Analizador CFDI", desc: "Análisis fiscal masivo de XML", status: "Disponible", url: "https://axml.erickddp.com" },
     { name: "CFDI SQL Lab", desc: "Consultas y dashboards sobre CFDI", status: "Disponible", url: "https://sql.erickddp.com" },
-    { name: "EVOAPP", desc: "Herramientas contables en un flujo guiado", status: "Disponible", url: "https://app.evorix.com.mx" },
-    { name: "myfiscal", desc: "Declaraciones asistidas", status: "Disponible", url: "https://myfiscal.erickddp.com" },
+    { name: "Timbra", desc: "Facturación CFDI 4.0 y cierre del mes", status: "Disponible", url: "https://factura.erickddp.com" },
+    { name: "Inteligencia MX", desc: "Leyes y cifras fiscales con su fuente", status: "Disponible", url: "https://erickddp.github.io/inteligencia-mx/" },
     { name: "ContHabil", desc: "Contabilidad RESICO automatizada", status: "En desarrollo" },
     { name: "Nómina EDDP", desc: "Motor de nómina propio", status: "En desarrollo" },
     { name: "Descarga masiva de XML", desc: "Descarga y clasificación de CFDI del SAT", status: "En desarrollo" },
-    { name: "Facturador CFDI 4.0", desc: "Facturación propia con PAC", status: "En desarrollo" },
   ],
   testimonials: [] as { quote: string; name: string; role: string }[], // solo reales con permiso
   pricesPlusTax: true,
