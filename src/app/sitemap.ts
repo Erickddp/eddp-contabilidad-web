@@ -1,14 +1,18 @@
 import type { MetadataRoute } from "next";
+import { historial } from "@/content/historial";
 import { SITE_URL } from "@/lib/seo";
 
-// Solo rutas que ya existen. Agregar aquí /precios y las landings cuando se publiquen (fases 3 y 4).
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: `${SITE_URL}/`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
+  const rutas = [
+    "/",
+    "/contabilidad",
+    "/saldo-a-favor",
+    "/proyectos",
+    "/cv",
+    "/cv/en",
+    "/aviso-de-privacidad",
+    "/terminos",
+    ...historial.map((h) => `/proyectos/historial/${h.slug}`),
   ];
+  return rutas.map((r) => ({ url: `${SITE_URL}${r}`, lastModified: new Date() }));
 }

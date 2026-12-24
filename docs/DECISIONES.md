@@ -77,3 +77,23 @@ Rendimiento (lo que se aprendió midiendo):
 - Imagen para compartir generada con `opengraph-image.tsx` (negro, cielo y la doble raya) y JSON-LD `AccountingService` + `ProfessionalService` en el layout, sin calle.
 - Íconos propios (`icon.png` 512 y `apple-icon.png` 180: logo sobre negro con borde cielo); se quitó el favicon por defecto de Next.
 - `sitemap.xml` solo lista `/` por ahora; agregar `/precios` y las landings cuando existan.
+
+## Sitio unificado en erickddp.com (2026-12-24, pedido de Rick)
+
+Un solo proyecto reemplaza cuatro sitios sueltos, con la misma nav, pie, colores y componentes:
+
+| Antes | Ahora |
+|---|---|
+| erickddp.com (EDDP-MAIN) | `/` |
+| clientes.erickddp.com | `/contabilidad` (el home anterior, sin cambios de contenido) |
+| web.erickddp.com (EDDP-WEB) | `/saldo-a-favor` |
+| proyectos.erickddp.com (proyectos_erickddp) | `/proyectos` y `/proyectos/historial/[slug]` |
+| cv.erickddp.com (cv_eddp) | `/cv` y `/cv/en` |
+
+- Redirecciones por dominio en `next.config.ts`; conservan los parámetros de los anuncios (`utm_source`, `ad`).
+- La preventa cambia sola: `saldoAFavor` en `src/content/pricing.ts` (fecha, precio de preventa y precio normal).
+- Cédula 13758780, confirmada con la constancia de la SEP (`public/docs/constancia-cedula.pdf`).
+- El pie enlazaba a cinco páginas que no existían y Precios a `/precios`: ahora hay aviso y términos (texto de erickddp.com) y los servicios únicos se listan en Precios.
+- El blog se lee del feed de Blogger cada hora; si falla, quedan los temas.
+
+Para publicar: unir la rama a `main`, poner `NEXT_PUBLIC_SITE_URL=https://erickddp.com` en Vercel, agregar los cinco dominios al proyecto y cambiar el DNS. Primero erickddp.com; los demás al final.

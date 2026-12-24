@@ -43,7 +43,7 @@ export function CtaFinal() {
             {ctaFinal.agendar}
           </Button>
           {webhook && (
-            <Button href="/#formulario" variant="secundario">
+            <Button href="/contabilidad#formulario" variant="secundario">
               {ctaFinal.formulario}
             </Button>
           )}

@@ -57,8 +57,6 @@ export function Tecnologia() {
           </Desplegable>
           <a
             href={site.social.projects}
-            target="_blank"
-            rel="noopener"
             className="legible mt-2 inline-flex min-h-11 items-center text-sm text-blanco underline decoration-cielo underline-offset-4 hover:decoration-2"
           >
             {tecnologiaCopy.verTodo}

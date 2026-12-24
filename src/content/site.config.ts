@@ -1,16 +1,16 @@
 export const site = {
-  brand: "EDDP Servicios Contables",
+  brand: "EDDP Servicios",
   shortBrand: "EDDP",
   owner: "Erick Domínguez Del Prado",
   title: "Contador Público",
-  cedula: "", // TODO(Rick): confirmar en cedulaprofesional.sep.gob.mx (13182616 vs 13758780)
+  cedula: "13758780", // según la constancia de la SEP (public/docs/constancia-cedula.pdf)
   education: [
     { title: "Licenciatura en Contaduría Pública", school: "CESCIJUC", years: "2019–2022" },
     { title: "Licenciatura en Inteligencia Artificial", school: "UTEL", years: "En curso" },
   ],
   stats: {
     years: "Más de 6 años de experiencia",
-    companies: "Más de 40 empresas llevadas en corporativo", // TODO(Rick): confirmar
+    companies: "Más de 86 empresas administradas", // dato de erickddp.com y del CV
   },
   locality: "Cuajimalpa de Morelos, Ciudad de México",
   inPersonArea: ["Cuajimalpa", "Santa Fe", "Álvaro Obregón", "Huixquilucan"],
@@ -30,11 +30,11 @@ export const site = {
     facebook: "https://www.facebook.com/profile.php?id=61584844233250",
     github: "https://github.com/Erickddp",
     personal: "https://erickddp.com",
-    projects: "https://proyectos.erickddp.com",
+    projects: "/proyectos",
+    blog: "https://blog.erickddp.com",
+    certificaciones: "https://nsl-reconocimientos.blogspot.com/",
   },
   tools: [
-    { name: "Analizador CFDI", desc: "Análisis fiscal masivo de XML", status: "Disponible", url: "https://axml.erickddp.com" },
-    { name: "CFDI SQL Lab", desc: "Consultas y dashboards sobre CFDI", status: "Disponible", url: "https://sql.erickddp.com" },
     { name: "Timbra", desc: "Facturación CFDI 4.0 y cierre del mes", status: "Disponible", url: "https://factura.erickddp.com" },
     { name: "Inteligencia MX", desc: "Leyes y cifras fiscales con su fuente", status: "Disponible", url: "https://erickddp.github.io/inteligencia-mx/" },
     { name: "ContHabil", desc: "Contabilidad RESICO automatizada", status: "En desarrollo" },

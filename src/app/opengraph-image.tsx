@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { site } from "@/content/site.config";
 import { SITE_URL } from "@/lib/seo";
 
-export const alt = "EDDP Servicios Contables: tus impuestos, en equilibrio.";
+export const alt = "EDDP Servicios: finanzas y tecnología para tu negocio.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,13 +27,13 @@ export default function OpengraphImage() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 26, letterSpacing: 6, color: "rgba(255,255,255,0.6)" }}>
           <div style={{ width: 40, height: 2, background: "#38bdf8" }} />
-          CONTADOR PÚBLICO · ESTRATEGIA FISCAL
+          CONTADOR PÚBLICO · INTELIGENCIA ARTIFICIAL
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 96, fontWeight: 800, letterSpacing: -4, lineHeight: 1 }}>Tus impuestos,</div>
+          <div style={{ fontSize: 96, fontWeight: 800, letterSpacing: -4, lineHeight: 1 }}>Finanzas</div>
           <div style={{ fontSize: 96, fontWeight: 800, letterSpacing: -4, lineHeight: 1.05, color: "#38bdf8" }}>
-            en equilibrio.
+            y tecnología.
           </div>
           {/* Doble raya */}
           <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 28, width: 420 }}>

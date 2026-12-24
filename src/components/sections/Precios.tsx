@@ -1,13 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { Carrusel } from "@/components/ui/Carrusel";
 import { Cifra } from "@/components/ui/Cifra";
 import { Desplegable } from "@/components/ui/Desplegable";
 import { preciosCopy } from "@/content/home";
-import { extras, plans, pricingConfig, type Plan } from "@/content/pricing";
+import { extras, plans, pricingConfig, type Plan, oneOffServices } from "@/content/pricing";
 import { trackWhatsapp } from "@/lib/analytics";
 import { waLink } from "@/lib/whatsapp";
 import { Etiqueta } from "@/components/ui/Etiqueta";
@@ -151,14 +150,13 @@ export function Precios() {
             <li>
               {extras.frontera.name}: +{fmt(extras.frontera.monthly)}/mes.
             </li>
-            <li>
-              <Link
-                href="/precios"
-                className="inline-flex min-h-11 items-center text-blanco underline decoration-cielo underline-offset-4"
-              >
-                {preciosCopy.verTodo}
-              </Link>
-            </li>
+            {/* Servicios únicos: antes enlazaba a /precios, que no existe. */}
+            {oneOffServices.map((s) => (
+              <li key={s.name}>
+                {s.name}: {s.from === "Gratis" ? "gratis" : `desde ${s.from}`}
+                {s.note ? ` (${s.note})` : ""}.
+              </li>
+            ))}
           </ul>
         </Desplegable>
       </div>

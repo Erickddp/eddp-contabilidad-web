@@ -1,8 +1,8 @@
 export const navLinks = [
-  { label: "Servicios", href: "/#servicios" },
-  { label: "Estrategia", href: "/#estrategia" },
-  { label: "Precios", href: "/#precios" },
-  { label: "Casos", href: "/#casos" },
-  { label: "Sobre mí", href: "/#sobre-mi" },
-  { label: "Preguntas", href: "/#preguntas" },
+  { label: "Contabilidad", href: "/contabilidad" },
+  { label: "Páginas web", href: "/#paginas-web" },
+  { label: "Proyectos", href: "/proyectos" },
+  { label: "Saldo a favor", href: "/saldo-a-favor" },
+  { label: "Blog", href: "https://blog.erickddp.com" },
+  { label: "CV", href: "/cv" },
 ] as const;

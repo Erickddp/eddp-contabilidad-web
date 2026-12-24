@@ -2,14 +2,15 @@ import { borderCities } from "@/content/cities";
 import { site } from "@/content/site.config";
 
 /** URL pública del sitio. En Vercel se fija con NEXT_PUBLIC_SITE_URL. */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://clientes.erickddp.com").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://erickddp.com").replace(/\/$/, "");
 
 export const seo = {
-  title: "Contador Público en línea | Contabilidad y estrategia fiscal | EDDP Servicios Contables",
-  shortTitle: "EDDP Servicios Contables",
+  title: "Erick Domínguez Del Prado | Contador público, páginas web e IA para negocios",
+  shortTitle: "EDDP Servicios",
   description:
-    "Contabilidad mensual, declaraciones, nómina y estrategia fiscal para personas físicas y empresas en todo México. Pagas lo que marca la ley, ni un peso de más. Primera revisión gratis por WhatsApp.",
-  ogTitle: "Tus impuestos, en equilibrio. | EDDP Servicios Contables",
+    "Contabilidad, páginas web, facturación y automatización con IA para personas y negocios en todo México. Te atiende un contador público, por WhatsApp.",
+  contabilidad: "Contabilidad mensual, declaraciones, nómina y estrategia fiscal para personas físicas y empresas en todo México. Pagas lo que marca la ley, ni un peso de más. Primera revisión gratis por WhatsApp.",
+  ogTitle: "Erick Domínguez Del Prado | Finanzas y tecnología para tu negocio",
   keywords: [
     "contador público",
     "contador en línea",
@@ -36,7 +37,7 @@ export function negocioJsonLd() {
     url: SITE_URL,
     logo: `${SITE_URL}/brand/logo.png`,
     image: `${SITE_URL}/opengraph-image`,
-    description: seo.description,
+    description: seo.contabilidad,
     telephone: site.phoneDisplay,
     email: site.email,
     priceRange: "$$",
@@ -58,6 +59,6 @@ export function negocioJsonLd() {
       jobTitle: site.title,
       url: site.social.personal,
     },
-    sameAs: [site.social.linkedin, site.social.facebook, site.social.github, site.social.personal],
+    sameAs: [site.social.linkedin, site.social.facebook, site.social.github, site.social.blog],
   };
 }

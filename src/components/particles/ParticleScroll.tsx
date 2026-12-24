@@ -74,6 +74,8 @@ export function ParticleScroll() {
       });
       prev = stop;
     }
+    // Páginas con una sola forma (sin tramos): se fija esa forma y no la de la ruta anterior.
+    if (segments.length === 0 && prev) setSegment(prev, prev, 0, 0);
     recompute();
 
     const refresh = () => ScrollTrigger.refresh();

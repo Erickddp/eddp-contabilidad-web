@@ -10,7 +10,10 @@ export type WaTemplate =
   | "servicio"
   | "agendar"
   | "cotizador"
-  | "estrategia";
+  | "estrategia"
+  | "pagina"
+  | "automatizar"
+  | "proyecto";
 
 const templates: Record<WaTemplate, string> = {
   general: "Hola Erick, vengo de tu página. Quiero información sobre tus servicios contables.",
@@ -21,6 +24,9 @@ const templates: Record<WaTemplate, string> = {
   nomina: "Hola Erick, necesito llevar la nómina de mi negocio.",
   servicio: "Hola Erick, quiero información sobre: {servicio}.",
   agendar: "Hola Erick, quiero agendar una llamada. Mi horario disponible es: ",
+  pagina: "Hola Erick, quiero cotizar una página web. Mi negocio es: ",
+  automatizar: "Hola Erick, me interesa automatizar mi negocio.",
+  proyecto: "Hola Erick, quiero platicar un proyecto: ",
   estrategia:
     "Hola Erick, quiero saber cuánto podría ahorrar con una estrategia fiscal. Mi situación es: ",
   cotizador:
@@ -40,4 +46,9 @@ export function bookingLink(): { href: string; external: boolean } {
   return site.bookingUrl
     ? { href: site.bookingUrl, external: true }
     : { href: waLink("agendar"), external: true };
+}
+
+/** Link con un mensaje armado en la página (por ejemplo, el diagnóstico de saldo a favor). */
+export function waTexto(texto: string): string {
+  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(texto)}`;
 }

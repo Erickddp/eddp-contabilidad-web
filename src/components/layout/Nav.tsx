@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
@@ -15,6 +16,7 @@ import { navLinks } from "./nav-links";
 const MENU_ID = "menu-movil";
 
 export function Nav() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -113,7 +115,8 @@ export function Nav() {
               <li key={l.href}>
                 <Link
                   href={l.href}
-                  className="inline-flex min-h-11 items-center rounded-full px-4 text-[15px] text-blanco/85 transition-colors duration-150 hover:bg-blanco/10 hover:text-blanco"
+                  aria-current={pathname === l.href ? "page" : undefined}
+                  className="inline-flex min-h-11 items-center rounded-full px-4 text-[15px] text-blanco/85 transition-colors duration-150 hover:bg-blanco/10 hover:text-blanco aria-[current=page]:bg-cielo/15 aria-[current=page]:text-cielo-300"
                 >
                   {l.label}
                 </Link>
