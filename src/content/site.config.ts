@@ -10,7 +10,7 @@ export const site = {
   ],
   stats: {
     years: "Más de 6 años de experiencia",
-    companies: "Más de 86 empresas administradas", // dato de erickddp.com y del CV
+    companies: "Más de 86 empresas en mi carrera", // total de toda su carrera (confirmado por Rick, dic 2026)
   },
   locality: "Cuajimalpa de Morelos, Ciudad de México",
   inPersonArea: ["Cuajimalpa", "Santa Fe", "Álvaro Obregón", "Huixquilucan"],

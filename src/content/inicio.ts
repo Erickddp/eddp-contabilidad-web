@@ -7,7 +7,7 @@ const pesos = (n: number) => `$${n.toLocaleString("es-MX")}`;
 export const portada = {
   etiqueta: "Contador público · Inteligencia artificial",
   frase: "Construyo el puente entre las finanzas y la tecnología que viene.",
-  datos: [`Cédula ${site.cedula}`, "Más de 6 años", "Más de 86 empresas administradas"],
+  datos: [`Cédula ${site.cedula}`, "Más de 6 años", site.stats.companies],
 };
 
 /** Las cuatro puertas de entrada del sitio. */
