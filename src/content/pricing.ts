@@ -94,6 +94,14 @@ export const extras = {
   },
 };
 
+/** Página /saldo-a-favor. Al pasar `fin`, la página cambia sola al precio normal. */
+export const saldoAFavor = {
+  ejercicio: 2026,
+  preventa: 800,
+  normal: 1200,
+  fin: "2026-12-31T23:59:59-06:00",
+};
+
 export type OneOffService = { name: string; from: string; note?: string };
 
 export const oneOffServices: OneOffService[] = [

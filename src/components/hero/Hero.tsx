@@ -52,6 +52,8 @@ export function Hero() {
         cancelled = true;
         tl?.kill();
         split?.revert();
+        // Al salir de la página, la nav no debe quedar a medio aparecer.
+        if (nav) gsap.set(nav, { clearProps: "opacity,transform" });
       };
     },
     { scope: root },

@@ -2,7 +2,7 @@
 
 # EDDP Servicios Contables — sitio de ventas
 
-Sitio para vender servicios contables del C.P. Erick Domínguez Del Prado. Dominio: `clientes.erickddp.com`. Repo: `Erickddp/eddp-contabilidad-web` (privado).
+Sitio único del C.P. Erick Domínguez Del Prado: portada, contabilidad, saldo a favor, proyectos y CV. Dominio: `erickddp.com` (los subdominios anteriores redirigen; ver `docs/DECISIONES.md`). Repo: `Erickddp/eddp-contabilidad-web` (privado).
 
 **Fuente de verdad:** `docs/CAMBIO-V2.md` (tiene prioridad) y `docs/PROMPT-MAESTRO.md`. Lee los dos completos antes de tocar código y trabaja solo la fase que se te pida. Sitio en español de México, tuteando.
 
@@ -33,7 +33,12 @@ Sitio para vender servicios contables del C.P. Erick Domínguez Del Prado. Domin
 | Teléfono, correo, cédula, textos clave, redes, herramientas, testimonios | `src/content/site.config.ts` |
 | Precios, planes, extras, servicios únicos, reglas del cotizador | `src/content/pricing.ts` |
 | Preguntas frecuentes | `src/content/faq.ts` |
-| Textos del home (dolores, servicios, proceso, casos, sobre mí, CTA) | `src/content/home.ts` |
+| Portada (servicios, páginas web, blog) | `src/content/inicio.ts` |
+| Saldo a favor: textos / precio y fecha de preventa | `src/content/saldo.ts` / `pricing.ts` |
+| Proyectos vigentes / retirados | `src/content/proyectos.ts` / `historial.ts` |
+| CV en español e inglés | `src/content/cv.ts` |
+| Aviso de privacidad y términos | `src/content/legal.ts` |
+| Textos de /contabilidad (dolores, servicios, proceso, casos, sobre mí, CTA) | `src/content/home.ts` |
 | Escenarios del comparativo "Mismo ingreso. Otra estrategia." | `src/content/estrategia.ts` |
 | Ciudades fronterizas del mapa | `src/content/cities.ts` |
 | Variables (GA4, webhook, agenda) | `.env.local` (ver `.env.example`) |

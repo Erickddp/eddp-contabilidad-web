@@ -31,16 +31,23 @@ export function Footer() {
             <div>
               <h2 className="font-display text-sm font-semibold md:text-base">Servicios</h2>
               <ul className="mt-2">
-                <li><Link className={link} href="/frontera">Estímulo región fronteriza</Link></li>
-                <li><Link className={link} href="/regularizacion">Regularización fiscal</Link></li>
-                <li><Link className={link} href="/constituir-sas">Constituir una SAS</Link></li>
+                <li><Link className={link} href="/contabilidad">Contabilidad</Link></li>
+                <li><Link className={link} href="/contabilidad#precios">Precios</Link></li>
+                <li><Link className={link} href="/saldo-a-favor">Saldo a favor</Link></li>
+                <li><Link className={link} href="/#paginas-web">Páginas web</Link></li>
               </ul>
             </div>
             <div>
               <h2 className="font-display text-sm font-semibold md:text-base">Legal</h2>
               <ul className="mt-2">
                 <li><Link className={link} href="/aviso-de-privacidad">Aviso de privacidad</Link></li>
-                <li><Link className={link} href="/terminos">Términos</Link></li>
+                <li><Link className={link} href="/terminos">Términos y ética de IA</Link></li>
+              </ul>
+              <h2 className="mt-5 font-display text-sm font-semibold md:text-base">Más</h2>
+              <ul className="mt-2">
+                <li><Link className={link} href="/proyectos">Proyectos</Link></li>
+                <li><a className={link} href={site.social.blog}>Blog</a></li>
+                <li><Link className={link} href="/cv">CV</Link></li>
               </ul>
             </div>
             <div>
