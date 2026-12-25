@@ -24,8 +24,8 @@ export default function SaldoAFavor() {
 
   return (
     <div data-forma="5" data-wa="general" className="pb-20 md:pb-28">
-      <div className="mx-auto max-w-[1240px] lg:grid lg:grid-cols-12 lg:items-end">
-        <div className="lg:col-span-8">
+      <div className="mx-auto max-w-[1240px] xl:grid xl:grid-cols-12 xl:items-end">
+        <div className="xl:col-span-8">
           <Encabezado
             etiqueta={`Declaración anual ${saldoAFavor.ejercicio}`}
             titulo={
@@ -42,7 +42,7 @@ export default function SaldoAFavor() {
             </div>
           </Encabezado>
         </div>
-        <aside className="contenedor pb-12 lg:col-span-4 lg:pb-14 lg:pl-0">
+        <aside className="contenedor pb-12 xl:col-span-4 xl:pb-14 xl:pl-0 xl:pt-[calc(var(--nav-h)+24px)]">
           <div className="tarjeta borde-vivo activo p-6">
             <p className="text-sm text-blanco/70">{preventa ? "Preventa, solo en diciembre" : "Precio fijo"}</p>
             <p className="mt-1 flex items-baseline gap-3 font-display">
