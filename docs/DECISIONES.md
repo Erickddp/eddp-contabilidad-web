@@ -98,8 +98,7 @@ Un solo proyecto reemplaza cuatro sitios sueltos, con la misma nav, pie, colores
 
 Para publicar: unir la rama a `main`, poner `NEXT_PUBLIC_SITE_URL=https://erickddp.com` en Vercel, agregar los cinco dominios al proyecto y cambiar el DNS. Primero erickddp.com; los demás al final.
 
-## CV orientado a empleo híbrido (2026-12-28, pedido de Rick)
+## Página de CV (2026-12-28)
 
-- `/cv` abre con "Contador Público · SAP Business One" en lugar de "AI Engineer": las vacantes que busca piden contador. Los proyectos y la automatización siguen en la página.
-- Se quitó "solo remoto, por proyecto"; dice híbrido o remoto. No se menciona que busca empleo.
-- `public/docs/cv.pdf` es el CV de contador de una página. `cv-en.pdf` sigue en la versión anterior.
+- `/cv` abre con "Contador Público · SAP Business One" en lugar de "AI Engineer", para que coincida con la experiencia contable. Los proyectos y la automatización siguen en la página.
+- `public/docs/cv.pdf` es la versión de una página. `cv-en.pdf` sigue en la versión anterior.
