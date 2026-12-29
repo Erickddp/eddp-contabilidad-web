@@ -97,3 +97,8 @@ Un solo proyecto reemplaza cuatro sitios sueltos, con la misma nav, pie, colores
 - El blog se lee del feed de Blogger cada hora; si falla, quedan los temas.
 
 Para publicar: unir la rama a `main`, poner `NEXT_PUBLIC_SITE_URL=https://erickddp.com` en Vercel, agregar los cinco dominios al proyecto y cambiar el DNS. Primero erickddp.com; los demás al final.
+
+## Página de CV (2026-12-28)
+
+- `/cv` abre con "Contador Público · SAP Business One" en lugar de "AI Engineer", para que coincida con la experiencia contable. Los proyectos y la automatización siguen en la página.
+- `public/docs/cv.pdf` es la versión de una página. `cv-en.pdf` sigue en la versión anterior.

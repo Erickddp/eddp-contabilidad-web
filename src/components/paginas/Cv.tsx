@@ -28,7 +28,7 @@ export function Cv({ t, idioma }: { t: CvTextos; idioma: "es" | "en" }) {
     <article lang={idioma} data-forma="5" data-wa="proyecto" className="pb-20 md:pb-28">
       <div className="mx-auto max-w-[1240px] lg:grid lg:grid-cols-12 lg:items-center">
         <div className="lg:col-span-8">
-          <Encabezado etiqueta={`AI Engineer · ${t["hero.role2"]}`} titulo={site.owner} texto={t["hero.lead"]}>
+          <Encabezado etiqueta={`${t["hero.role2"]} · SAP Business One`} titulo={site.owner} texto={t["hero.lead"]}>
             <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:gap-3">
               <Button href={en ? "/docs/cv-en.pdf" : "/docs/cv.pdf"} external>{t["hero.cta3"]}</Button>
               <Button href={waLink("proyecto")} external variant="secundario">{t["hero.cta2"]}</Button>

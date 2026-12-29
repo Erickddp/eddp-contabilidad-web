@@ -3,9 +3,9 @@ import { Cv } from "@/components/paginas/Cv";
 import { cvEn } from "@/content/cv";
 
 export const metadata: Metadata = {
-  title: "Erick Domínguez: AI Engineer & CPA",
+  title: "Erick Domínguez: Accountant, SAP Business One and automation",
   description:
-    "AI Engineer with a CPA background. Automation, AI agents and tax tools for finance teams and SMBs. Available remote, per project or goal-based.",
+    "Licensed public accountant in Mexico City. Month-end close, reconciliations, taxes, SAP Business One and accounting automation with Python and n8n.",
   alternates: { canonical: "/cv/en", languages: { "es-MX": "/cv", en: "/cv/en" } },
 };
 
