@@ -3,9 +3,9 @@ import { Cv } from "@/components/paginas/Cv";
 import { cvEs } from "@/content/cv";
 
 export const metadata: Metadata = {
-  title: "CV de Erick Domínguez: AI Engineer y Contador Público",
+  title: "CV de Erick Domínguez: Contador Público, SAP Business One y automatización",
   description:
-    "AI Engineer con formación de Contador Público. Automatización, agentes de IA y herramientas fiscales para finanzas y PyMEs. Disponible remoto, por proyecto u objetivo.",
+    "Contador Público titulado en CDMX. Cierre mensual, conciliaciones, impuestos, SAP Business One y automatización contable con Python y n8n.",
   alternates: { canonical: "/cv", languages: { "es-MX": "/cv", en: "/cv/en" } },
 };
 
