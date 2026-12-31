@@ -105,6 +105,7 @@ export const plantillas: Plantilla[] = [
     descripcion: "Plantilla de Excel para estimar la pensión del IMSS por Ley 73 y comparar si conviene la Modalidad 40, de los 60 a los 65 años.",
     para: ["Quien empezó a cotizar antes del 1 de julio de 1997", "Familias que están decidiendo si pagar Modalidad 40", "Contadores que asesoran a quien se va a pensionar"],
     incluye: [
+      "Compara 25 combinaciones de salario y meses de Modalidad 40",
       "Compara la pensión de los 60 a los 65 años",
       "Costo de Modalidad 40 mes por mes, con los porcentajes de 2027 a 2030",
       "Salario promedio de las últimas 250 semanas",
@@ -114,6 +115,7 @@ export const plantillas: Plantilla[] = [
     limites: ["Es una estimación, no la resolución del IMSS", "Trae la UMA de 2026; cuando salga la de 2027, el archivo actualizado va sin costo"],
     hojas: [
       hoja("pension", 1, "Simulador", 1700, 1670, "Simulador con pensión mensual de $11,753.40 sin Modalidad 40 y $23,916.25 con ella"),
+      hoja("pension", 4, "Comparar opciones", 1700, 1595, "Pensión, costo y meses para recuperarlo con 5 salarios y 5 plazos de Modalidad 40"),
       hoja("pension", 2, "Edades", 1700, 676, "Pensión según la edad de retiro, de los 60 a los 65 años"),
       hoja("pension", 3, "Pagos Modalidad 40", 1700, 1436, "Pagos de Modalidad 40 mes por mes"),
     ],
@@ -123,7 +125,7 @@ export const plantillas: Plantilla[] = [
       calcula: [["Pensión sin Modalidad 40", "$11,753.40"], ["Pensión con Modalidad 40", "$23,916.25"], ["Costo de pagarla", "$366,309.82"]],
       total: ["La recupera en", "31 meses"],
     },
-    prueba: "900 resultados de 60 personas al azar",
+    prueba: "5,400 resultados de 60 personas al azar",
     video: video("pension"),
   },
   {
