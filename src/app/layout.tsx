@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import { Footer } from "@/components/layout/Footer";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
 import { Nav } from "@/components/layout/Nav";
@@ -12,18 +12,20 @@ import { SITE_URL, negocioJsonLd, seo } from "@/lib/seo";
 import { site } from "@/content/site.config";
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
+/** Fuentes dentro del repo (licencia OFL): si Google Fonts falla, la publicación no se cae. */
+const jakarta = localFont({
+  src: "../fonts/plus-jakarta-sans-latin.woff2",
   variable: "--font-jakarta",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+  weight: "200 800",
   display: "swap",
 });
 
-const jetbrains = JetBrains_Mono({
+const jetbrains = localFont({
+  src: "../fonts/jetbrains-mono-latin.woff2",
   variable: "--font-jetbrains",
-  subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: "100 800",
   display: "swap",
+  adjustFontFallback: false,
 });
 
 export const metadata: Metadata = {

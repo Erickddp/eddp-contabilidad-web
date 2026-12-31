@@ -38,7 +38,7 @@ export default function Plantillas() {
         <div>
           <h1 className="legible font-display text-[clamp(2.3rem,4.4vw,3.9rem)] font-extrabold leading-[1.02] tracking-[-0.04em]">{pagina.titulo}</h1>
           <p className="legible mt-5 max-w-[48ch] text-blanco/80 md:text-lg">{pagina.texto}</p>
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap xl:flex-nowrap">
             <Button href="#catalogo">Ver las cinco plantillas</Button>
             <Button href={waLink("plantilla")} external variant="secundario" className="max-md:!hidden" icon={<WhatsAppIcon size={18} />}>Tengo una duda</Button>
           </div>

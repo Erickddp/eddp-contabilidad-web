@@ -106,4 +106,5 @@ Para publicar: unir la rama a `main`, poner `NEXT_PUBLIC_SITE_URL=https://erickd
 - Los videos son grabaciones de la plantilla en uso (720 px, menos de 1 MB); la conciliación todavía no tiene.
 - Los botones de compra son `<a>`, no `<Link>`: la precarga de Next crearía un cobro por cada visita.
 - "Las cuentas ya se revisaron" muestra las comparaciones automáticas contra un cálculo aparte. No hay reseñas ni número de ventas porque todavía no existen.
+- Las dos fuentes pasan de `next/font/google` a archivos en `src/fonts`: el 31-dic una publicación falló porque Google Fonts no respondió.
 - En la ficha, la barra fija del teléfono cambia "Agendar" por "Comprar".
