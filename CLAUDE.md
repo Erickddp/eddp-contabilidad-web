@@ -36,6 +36,7 @@ Sitio único del C.P. Erick Domínguez Del Prado: portada, contabilidad, saldo a
 | Portada (servicios, páginas web, blog) | `src/content/inicio.ts` |
 | Saldo a favor: textos / precio y fecha de preventa | `src/content/saldo.ts` / `pricing.ts` |
 | Proyectos vigentes / retirados | `src/content/proyectos.ts` / `historial.ts` |
+| Plantillas de Excel (textos, precios, hojas, preguntas; el cobro real está en n8n) | `src/content/plantillas.ts` |
 | CV en español e inglés | `src/content/cv.ts` |
 | Aviso de privacidad y términos | `src/content/legal.ts` |
 | Textos de /contabilidad (dolores, servicios, proceso, casos, sobre mí, CTA) | `src/content/home.ts` |

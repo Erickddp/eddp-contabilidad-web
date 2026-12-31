@@ -13,7 +13,8 @@ export type WaTemplate =
   | "estrategia"
   | "pagina"
   | "automatizar"
-  | "proyecto";
+  | "proyecto"
+  | "plantilla";
 
 const templates: Record<WaTemplate, string> = {
   general: "Hola Erick, vengo de tu página. Quiero información sobre tus servicios contables.",
@@ -27,6 +28,7 @@ const templates: Record<WaTemplate, string> = {
   pagina: "Hola Erick, quiero cotizar una página web. Mi negocio es: ",
   automatizar: "Hola Erick, me interesa automatizar mi negocio.",
   proyecto: "Hola Erick, quiero platicar un proyecto: ",
+  plantilla: "Hola Erick, tengo una duda sobre tus plantillas de Excel: ",
   estrategia:
     "Hola Erick, quiero saber cuánto podría ahorrar con una estrategia fiscal. Mi situación es: ",
   cotizador:

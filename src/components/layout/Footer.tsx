@@ -33,6 +33,7 @@ export function Footer() {
               <ul className="mt-2">
                 <li><Link className={link} href="/contabilidad">Contabilidad</Link></li>
                 <li><Link className={link} href="/contabilidad#precios">Precios</Link></li>
+                <li><Link className={link} href="/plantillas">Plantillas de Excel</Link></li>
                 <li><Link className={link} href="/saldo-a-favor">Saldo a favor</Link></li>
                 <li><Link className={link} href="/#paginas-web">Páginas web</Link></li>
               </ul>

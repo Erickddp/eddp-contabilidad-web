@@ -104,8 +104,8 @@ export function Nav() {
             priority
           />
           <span className="whitespace-nowrap font-display text-lg font-semibold tracking-tight">
-            <span className="md:hidden">{site.shortBrand}</span>
-            <span className="hidden md:inline">{site.brand}</span>
+            <span className="md:hidden lg:inline xl:hidden">{site.shortBrand}</span>
+            <span className="hidden md:inline lg:hidden xl:inline">{site.brand}</span>
           </span>
         </Link>
 
@@ -116,7 +116,7 @@ export function Nav() {
                 <Link
                   href={l.href}
                   aria-current={pathname === l.href ? "page" : undefined}
-                  className="inline-flex min-h-11 items-center whitespace-nowrap rounded-full px-3 text-sm text-blanco/85 xl:px-4 xl:text-[15px] transition-colors duration-150 hover:bg-blanco/10 hover:text-blanco aria-[current=page]:bg-cielo/15 aria-[current=page]:text-cielo-300"
+                  className="inline-flex min-h-11 items-center whitespace-nowrap rounded-full px-2.5 text-sm text-blanco/85 xl:px-4 xl:text-[15px] transition-colors duration-150 hover:bg-blanco/10 hover:text-blanco aria-[current=page]:bg-cielo/15 aria-[current=page]:text-cielo-300"
                 >
                   {l.label}
                 </Link>
