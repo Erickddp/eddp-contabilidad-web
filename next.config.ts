@@ -10,6 +10,14 @@ const antes = (host: string, source: string, destination: string) => ({
 });
 
 const nextConfig: NextConfig = {
+  /** El cobro y la entrega de /plantillas los hace n8n; aquí solo se muestran bajo erickddp.com. */
+  async rewrites() {
+    const n8n = "https://n8n.erickddp.com/webhook";
+    return [
+      { source: "/plantillas/comprar", destination: `${n8n}/plantillas-comprar` },
+      { source: "/plantillas/descarga", destination: `${n8n}/plantillas-descarga` },
+    ];
+  },
   async redirects() {
     return [
       antes("clientes.erickddp.com", "/:path*", "/contabilidad"),

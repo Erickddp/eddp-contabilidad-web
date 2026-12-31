@@ -97,3 +97,14 @@ Un solo proyecto reemplaza cuatro sitios sueltos, con la misma nav, pie, colores
 - El blog se lee del feed de Blogger cada hora; si falla, quedan los temas.
 
 Para publicar: unir la rama a `main`, poner `NEXT_PUBLIC_SITE_URL=https://erickddp.com` en Vercel, agregar los cinco dominios al proyecto y cambiar el DNS. Primero erickddp.com; los demás al final.
+
+## Plantillas de Excel (2026-12-31, pedido de Rick)
+
+- `/plantillas` y una ficha por producto en `/plantillas/[slug]` reemplazan la página suelta de n8n: Rick la vio tan simple que le causaba desconfianza. Todo el contenido vive en `src/content/plantillas.ts`.
+- Pieza central: `Libro`, un visor con las capturas reales de cada hoja y sus pestañas abajo, como en Excel. Las capturas salen del archivo "Ejemplo lleno" que recibe el comprador.
+- El cobro y la entrega siguen en n8n. `next.config.ts` muestra `/plantillas/comprar` y `/plantillas/descarga` bajo erickddp.com con `rewrites`. El precio que se cobra es el de n8n: si cambia, se edita en los dos lados.
+- Los videos son grabaciones de la plantilla en uso (720 px, menos de 1 MB); la conciliación todavía no tiene.
+- Los botones de compra son `<a>`, no `<Link>`: la precarga de Next crearía un cobro por cada visita.
+- "Las cuentas ya se revisaron" muestra las comparaciones automáticas contra un cálculo aparte. No hay reseñas ni número de ventas porque todavía no existen.
+- Las dos fuentes pasan de `next/font/google` a archivos en `src/fonts`: el 31-dic una publicación falló porque Google Fonts no respondió.
+- En la ficha, la barra fija del teléfono cambia "Agendar" por "Comprar".

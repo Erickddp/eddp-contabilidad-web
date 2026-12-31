@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { historial } from "@/content/historial";
+import { plantillas } from "@/content/plantillas";
 import { SITE_URL } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -7,6 +8,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/",
     "/contabilidad",
     "/saldo-a-favor",
+    "/plantillas",
+    ...plantillas.map((p) => `/plantillas/${p.slug}`),
     "/proyectos",
     "/cv",
     "/cv/en",
