@@ -106,7 +106,7 @@ export type OneOffService = { name: string; from: string; note?: string };
 
 export const oneOffServices: OneOffService[] = [
   { name: "Diagnóstico fiscal (20–30 min)", from: "Gratis" },
-  { name: "Declaración anual persona física (sueldos, deducciones)", from: "$800" },
+  { name: "Declaración anual persona física (sueldos, deducciones)", from: `$${saldoAFavor.normal.toLocaleString("es-MX")}` },
   { name: "Declaración anual persona física con actividad", from: "$1,500" },
   { name: "Declaración anual persona moral", from: "$4,500" },
   { name: "Regularización fiscal (diagnóstico y plan)", from: "$2,500", note: "+ $350 por mes atrasado presentado" },
