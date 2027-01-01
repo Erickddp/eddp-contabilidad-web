@@ -142,13 +142,15 @@ export const plantillas: Plantilla[] = [
       "Resumen por mes con ventas, costo, ganancia y margen",
       "Aviso cuando un producto se agota o hay que pedirlo",
       "Lo que te deben y lo que debes",
+      "Nota de venta: escribes el folio y se llena sola, hasta 20 productos",
       "Cotización con descuento e IVA, lista para guardar en PDF",
     ],
-    limites: ["No factura ni timbra"],
+    limites: ["No factura ni timbra; la nota de venta no es un CFDI"],
     hojas: [
       hoja("ventas", 1, "Resumen", 1700, 1347, "Resumen de ventas, costo y ganancia por mes con gráfica y los productos más vendidos"),
       hoja("ventas", 2, "Productos", 1700, 538, "Catálogo de productos con existencia y aviso de qué hay que pedir"),
-      hoja("ventas", 3, "Movimientos", 1700, 552, "Captura de ventas y compras, un renglón por movimiento"),
+      hoja("ventas", 5, "Movimientos", 1700, 539, "Captura de ventas y compras, un renglón por movimiento"),
+      hoja("ventas", 6, "Nota de venta", 1700, 2213, "Nota de venta con folio, cliente, productos, IVA y total de $1,380.00"),
       hoja("ventas", 4, "Cotización", 1700, 1657, "Cotización con descuento por renglón, IVA y total"),
     ],
     ejemplo: {
@@ -157,7 +159,7 @@ export const plantillas: Plantilla[] = [
       calcula: [["Ventas sin IVA", "$42,000.07"], ["Costo de lo vendido", "−$25,490.05"], ["Margen", "39.3 %"]],
       total: ["Ganancia", "$16,510.02"],
     },
-    prueba: "4,945 resultados de 4 negocios al azar",
+    prueba: "5,125 resultados de 4 negocios al azar",
     video: video("ventas"),
   },
   {
