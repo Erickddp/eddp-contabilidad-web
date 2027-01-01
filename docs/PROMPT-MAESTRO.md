@@ -580,7 +580,7 @@ Usa la sección 4. Diseño tipo ficha de expediente sobre papel: problema → qu
 | Servicio | Desde |
 |---|---|
 | Diagnóstico fiscal (20–30 min) | **Gratis** |
-| Declaración anual persona física (sueldos, deducciones) | $800 |
+| Declaración anual persona física (sueldos, deducciones) | $1,200 (desde el 1-ene-2027) |
 | Declaración anual persona física con actividad | $1,500 |
 | Declaración anual persona moral | $4,500 |
 | Regularización fiscal (diagnóstico y plan) | $2,500 + $350 por mes atrasado presentado |

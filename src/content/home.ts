@@ -30,6 +30,8 @@ export type Servicio = {
   paraQuien?: string;
   entregables: string[];
   desde: string;
+  /** El precio se muestra tal cual, sin "+ IVA". */
+  sinIva?: boolean;
   wa: { template: WaTemplate; vars?: Record<string, string> };
 };
 
@@ -131,6 +133,7 @@ export const servicios: Servicio[] = [
     paraQuien: "Asalariados con deducciones, personas con actividad y empresas.",
     entregables: ["Cálculo con deducciones personales bien aplicadas", "Presentación a tiempo"],
     desde: oneOff("Declaración anual persona física (sueldos"),
+    sinIva: true, // igual que en /saldo-a-favor
     wa: { template: "servicio", vars: { servicio: "Declaración anual" } },
   },
   {

@@ -19,7 +19,7 @@ function Tarjeta({ s }: { s: Servicio }) {
       {s.paraQuien && <p className="mt-1.5 text-sm text-blanco/70 md:text-[15px]">{s.paraQuien}</p>}
       <p className="cifras mb-4 mt-4 text-sm text-blanco/70">
         Desde <span className="font-display text-lg font-bold text-cielo-300">{s.desde}</span>
-        {pricingConfig.pricesPlusTax && /^[+$]/.test(s.desde) ? " + IVA" : ""}
+        {pricingConfig.pricesPlusTax && !s.sinIva && /^[+$]/.test(s.desde) ? " + IVA" : ""}
       </p>
       <Desplegable label="Qué incluye" className="mt-auto">
         <ul className="space-y-1.5 text-sm text-blanco/85">

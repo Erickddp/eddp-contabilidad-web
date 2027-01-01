@@ -108,3 +108,8 @@ Para publicar: unir la rama a `main`, poner `NEXT_PUBLIC_SITE_URL=https://erickd
 - "Las cuentas ya se revisaron" muestra las comparaciones automáticas contra un cálculo aparte. No hay reseñas ni número de ventas porque todavía no existen.
 - Las dos fuentes pasan de `next/font/google` a archivos en `src/fonts`: el 31-dic una publicación falló porque Google Fonts no respondió.
 - En la ficha, la barra fija del teléfono cambia "Agendar" por "Comprar".
+
+## Declaración anual a $1,200 (2026-12-31, pedido de Rick)
+
+- Desde el 1 de enero de 2027 la anual de asalariados cuesta $1,200 en `/contabilidad` y en `/saldo-a-favor`. El precio sale de `saldoAFavor.normal` en `src/content/pricing.ts`, para no tenerlo en dos lugares.
+- En `/contabilidad` esa tarjeta ya no dice "+ IVA" (`sinIva` en `home.ts`), para que coincida con `/saldo-a-favor`.
